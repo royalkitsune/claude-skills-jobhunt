@@ -1,0 +1,15 @@
+{
+  "name": "claude-skills-jobhunt",
+  "description": "Job-search safety skills for Claude Code. REQUIRES an email connector (Gmail or Outlook).",
+  "owner": {
+    "name": "royalkitsune"
+  },
+  "plugins": [
+    {
+      "name": "jobhunt",
+      "source": "./plugins/jobhunt",
+      "description": "Job-search safety skills for Claude Code. REQUIRES an email connector (Gmail or Outlook).",
+      "version": "1.0.0"
+    }
+  ]
+}
