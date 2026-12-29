@@ -9,7 +9,7 @@
       "name": "jobhunt",
       "source": "./plugins/jobhunt",
       "description": "Job-search safety skills for Claude Code. REQUIRES an email connector (Gmail or Outlook).",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   ]
 }
